@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Leo Straccia, software engineer. Cloud infrastructure, capacity planning, and research.">
+<meta name="theme-color" content="#eef0e8">
+<title>Leo Straccia | Software Engineer</title>
+<style>
+:root{color-scheme:light;--page:#eef0e8;--ink:#1b2721;--muted:#47554c;--line:#b9c2b4;--green:#224d3b;--white:#f7f8f2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+a{color:var(--green);text-underline-offset:.23em}a:focus-visible{outline:3px solid var(--green);outline-offset:5px}
+.wrap{width:min(1060px,100% - 56px);margin-inline:auto}
+.top{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid var(--line);gap:24px}
+.wordmark{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:680;text-decoration:none}
+.mark{background:var(--green);color:white;font:700 12px/30px ui-monospace,monospace;text-align:center;width:30px;border-radius:50%}
+nav{display:flex;gap:clamp(16px,3vw,34px);font-size:14px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.hero{padding:clamp(45px,8vw,100px) 0 clamp(40px,6vw,72px);display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,7vw,82px);align-items:center}
+.kicker{font:600 12px/1.55 ui-monospace,monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--green);margin:0 0 17px}
+h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1;letter-spacing:-.045em}
+h1{font-size:clamp(63px,9.4vw,124px);margin:0 0 22px}
+.lede{font-size:clamp(18px,2vw,23px);line-height:1.45;max-width:31ch;color:var(--muted);margin:0}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:22px;margin-top:27px;font-size:14px;font-weight:650}
+.button{background:var(--green);color:white;padding:10px 17px;border:1px solid var(--green);border-radius:3px;text-decoration:none}
+.button:hover{background:var(--ink)}
+.photo{margin:0;background:#d4ddd0;padding:9px;border:1px solid #a8b6a8;border-radius:6px}
+.photo img{display:block;width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 50%;border-radius:2px}
+figcaption{padding:9px 3px 1px;font:11px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#304037}
+.grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.card{padding:29px 28px 31px 0}
+.card+.card{border-left:1px solid var(--line);padding-left:32px}
+.card h2{font-size:clamp(31px,4vw,46px);margin:0 0 14px}
+.card p:not(.kicker){margin:0 0 12px;color:var(--muted);max-width:47ch}
+footer{padding:22px 0 34px;font-size:14px;color:var(--muted)}
+@media(max-width:670px){.wrap{width:calc(100% - 36px)}.top{padding:16px 0}.hero{grid-template-columns:1fr;gap:29px}.photo img{aspect-ratio:16/10}.grid{grid-template-columns:1fr}.card,.card+.card{padding:24px 0;border-left:0}.card+.card{border-top:1px solid var(--line)}}
+@media(max-width:340px){.top{gap:10px}.hero h1{font-size:52px}nav{gap:10px}}
+</style>
+</head>
+<body>
+<header class="top wrap">
+<a class="wordmark" href="./"><span class="mark" aria-hidden="true">LS</span> Leo Straccia</a>
+<nav aria-label="Profiles"><a href="https://github.com/Leo-Marmo/">GitHub</a><a href="https://www.linkedin.com/in/leostraccia">LinkedIn</a></nav>
+</header>
+<main class="wrap">
+<section class="hero" aria-labelledby="name">
+<div>
+<p class="kicker">Software engineering / Seattle</p>
+<h1 id="name">Leo Straccia</h1>
+<p class="lede">I build software for cloud infrastructure, with a focus on capacity planning and forecasting.</p>
+<div class="actions"><a class="button" href="https://www.linkedin.com/in/leostraccia">Connect on LinkedIn</a><a href="https://github.com/Leo-Marmo/">Explore GitHub</a></div>
+</div>
+<figure class="photo"><img src="./tetons.webp" alt="A view of the Teton mountains" width="1200" height="900"><figcaption>From the Tetons</figcaption></figure>
+</section>
+<div class="grid">
+<section class="card"><p class="kicker">01 / Engineering</p><h2>Cloud infrastructure</h2><p>I’m a senior software engineer at Microsoft. Before that, I worked on cloud capacity planning at AWS.</p></section>
+<section class="card"><p class="kicker">02 / Research</p><h2>Computer science &amp; economics</h2><p>I studied both at UC Berkeley. My economics honors thesis examined how private equity-backed companies performed after going public.</p><a href="https://econ.berkeley.edu/sites/default/files/2025-08/STRACCIA_Leonardo_FA23.pdf">Read the thesis (PDF)</a></section>
+</div>
+</main>
+<footer class="wrap">Leonardo Marmori Straccia</footer>
+</body>
+</html>
